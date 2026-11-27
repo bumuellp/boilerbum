@@ -19,4 +19,4 @@ vulnerability:
   ignorefile: .trivyignore
 
 # Default exit code (0 = non-blocking report)
-exit-code: 0
+exit-code: 1
