@@ -14,9 +14,9 @@ scanners:
   - secret
   - license
 
-# Ignorefile path
-vulnerability:
-  ignorefile: .trivyignore
+# Ignore file with accepted findings (top-level key; Trivy ignores it under "vulnerability:")
+ignorefile: .trivyignore
 
-# Exit code when findings match the severities above (1 = fail the check, 0 = report only)
+# Exit code for manual `trivy` runs when findings match the severities above.
+# The cabumtain-hook trivy hooks always pass --exit-code 1, so pre-commit and CI block regardless.
 exit-code: 1
