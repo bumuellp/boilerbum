@@ -18,5 +18,5 @@ scanners:
 vulnerability:
   ignorefile: .trivyignore
 
-# Default exit code (0 = non-blocking report)
+# Exit code when findings match the severities above (1 = fail the check, 0 = report only)
 exit-code: 1
