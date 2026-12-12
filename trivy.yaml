@@ -14,7 +14,8 @@ scanners:
   - secret
   - license
 
-# Ignore file with accepted findings (top-level key; Trivy ignores it under "vulnerability:")
+# Ignore file with accepted findings (top-level key; Trivy ignores it under "vulnerability:").
+# The file must exist, even if empty: Trivy stops with "ignore file not found" otherwise.
 ignorefile: .trivyignore
 
 # Exit code for manual `trivy` runs when findings match the severities above.
