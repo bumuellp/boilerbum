@@ -26,7 +26,7 @@ repos:
         types_or: [markdown, yaml, json]
 
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.264.1
+    rev: 45.40.4
     hooks:
       - id: renovate-config-validator
         files: ^(renovate-config\.json|\.github/renovate\.json)$
