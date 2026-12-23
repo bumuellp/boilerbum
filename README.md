@@ -47,7 +47,7 @@ pre-commit install --hook-type pre-commit --hook-type commit-msg
 
 ### 4. Set up template sync
 
-Add a `PAT_TEMPLATE_SYNC` secret (a fine-grained PAT or GitHub App token with contents, pull requests and **workflows** write access). `GITHUB_TOKEN` cannot change workflow files, and PRs it opens don't trigger CI. Turn on **Allow auto-merge** and require your CI check, so safe sync PRs wait for CI before merging.
+Add a `PAT_TEMPLATE_SYNC` secret (a fine-grained PAT with contents, pull requests and **workflows** write access). Or use a GitHub App with those permissions instead: set the repository variable `TEMPLATE_SYNC_APP_CLIENT_ID` and the secret `TEMPLATE_SYNC_APP_PRIVATE_KEY`, and the sync creates a short-lived token for each run. `GITHUB_TOKEN` cannot change workflow files, and PRs it opens don't trigger CI. Turn on **Allow auto-merge** and require your CI check, so safe sync PRs wait for CI before merging.
 
 ---
 
